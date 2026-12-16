@@ -24,16 +24,29 @@ Hoje lidero a [Lins Partners](https://linspartners.com) e a [Hyre](https://hyre.
 
 **Também trabalho com:** APIs REST, WebSocket, filas, workers, webhooks, idempotência, reconciliação, JWT, RBAC, OAuth2/OIDC, MFA, RLS, pgvector, PostGIS, OpenCV, Solidity, redes EVM, ERC-20, Web3.js, Ethers.js, agentes de IA, RAG, embeddings, busca semântica e automação de documentos.
 
-## Produtos
+## Produtos e projetos
 
-A maior parte do código dos produtos fica em repositório privado. No portfólio eu conto o problema, as escolhas técnicas e o que foi construído.
+A maior parte do código fica em repositório privado. Aqui está o mapa do que eu construí e mantenho, sem expor código, dado de cliente ou regra interna.
 
-| Produto | O que é | Stack principal |
-|---|---|---|
-| [Hyre](https://rafaellinsrj.github.io/projetos/hyre/) | SaaS para automatizar atendimento, conteúdo e rotinas de pequenas empresas | Next.js 16, React 19, Node.js 24, PostgreSQL 18 |
-| [The Moneta Post](https://rafaellinsrj.github.io/projetos/moneta/) | Portal de notícias financeiras em três idiomas, com pipeline editorial assistido por IA | Python, FastAPI, Celery, PostgreSQL com pgvector, Redis, Next.js |
-| [Vero Markets](https://rafaellinsrj.github.io/projetos/vero-markets/) | Plataforma de mercados de previsão com livro de ofertas, Pix e USDC | PHP, Laravel, React, TypeScript, MySQL, Redis, Go, Polygon |
-| [Certame](https://rafaellinsrj.github.io/projetos/certame/) | Plataforma de campanhas com premiação e operação de bastidores | Python, PostgreSQL, Redis, Docker, TypeScript |
+### Produtos principais
+
+- **[Lins Partners](https://linspartners.com)**: empresa que gerencia meus produtos e projetos de clientes. Site, painel administrativo, agentes de IA, MCPs e automações internas. Next.js, React, TypeScript, Node.js, PostgreSQL, Cloudflare e Docker.
+- **[Hyre](https://hyre.global)**: página na bio, respostas automáticas no direct e planejador de conteúdo para pequenas empresas. Nasceu como Bioo e depois virou Hyre. Next.js 16, React 19, Node.js 24 e PostgreSQL 18.
+- **Escolhi Brasil**: plataforma de conteúdo e serviços por cidade, com área administrativa, pagamentos, mapas e controle de acesso por cidade e função. PHP 8.3, PostgreSQL 17 com RLS, API REST, PWA, nginx, Cloudflare e Docker.
+- **The Moneta Post**: portal de notícias financeiras em três idiomas, com coleta, tradução, revisão e publicação assistidas por IA. Python, FastAPI, Celery, PostgreSQL com pgvector, Redis, Docker e Next.js.
+- **Vero Markets**: plataforma de mercados de previsão com livro de ofertas, Pix, USDC, KYC e motor de matching. PHP, Laravel, React, TypeScript, MySQL, Redis, Go e Polygon.
+- **Certame**: plataforma de campanhas com premiação, controles de origem e permissão, KYC e operação de bastidores. Python, PostgreSQL, Redis, Docker e TypeScript.
+- **ZapPop**: atendimento pelo WhatsApp em modelo white-label, com múltiplas instâncias, automações, IA e pagamentos. Node.js, TypeScript, React, PostgreSQL, Redis, nginx e PM2.
+- **LinsOS**: plataforma SaaS multi-tenant para agentes e automações. Next.js, FastAPI, PostgreSQL, Redis e Celery.
+- **Sitefacil**: criação e publicação de sites para pequenos negócios, com landing pages e automação comercial. TypeScript e Next.js.
+
+### Ferramentas web
+
+Projetos menores, feitos para resolver uma tarefa sem cadastro e sem enrolação: **Datera** para datas e contagem de dias, **TikTak** para relógios e fusos, **Qriar** para QR codes e links, **Sortea** para sorteios, **Somma** para calculadoras, **Currículo** para montar e exportar currículo, **Vrum** para consultas de veículos, **Plink** para moedas e criptoativos, **Lotta** para loterias, **Converto** para conversão de unidades, **My Download** para baixar vídeos públicos, **Feria** para feriados, **Zodia** para mapa astral, teste de **velocidade da internet** e **Dicionário dos sonhos**. As telas estão no [portfólio](https://rafaellinsrj.github.io/projetos/).
+
+### Sites, automações e experimentos
+
+Também construí sites e landing pages para clientes e projetos próprios, entre eles Via Manzoni, Arlene Zerbini, Autista Social, Caio Andaluz Advocacia, Dra. Vitória Feo, CGM Marcenaria, Fivex Solutions e Lins Payments. Na parte de automação, mantenho agentes internos da Lins Partners, importador de conversões offline do Google Ads, ferramentas de anúncios e experimentos de dados e trading. O código desses trabalhos fica privado.
 
 ## Código aberto
 
