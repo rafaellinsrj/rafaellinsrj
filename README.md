@@ -46,7 +46,7 @@ Projetos menores, feitos para resolver uma tarefa sem cadastro e sem enrolação
 
 ### Sites, automações e experimentos
 
-Também construí sites e landing pages para clientes e projetos próprios, entre eles Via Manzoni, Arlene Zerbini, Autista Social, Caio Andaluz Advocacia, Dra. Vitória Feo, CGM Marcenaria, Fivex Solutions e Lins Payments. Na parte de automação, mantenho agentes internos da Lins Partners, importador de conversões offline do Google Ads, ferramentas de anúncios e experimentos de dados e trading. O código desses trabalhos fica privado.
+Também construí sites e landing pages para clientes e projetos próprios, entre eles Via Manzoni, Arlene Zerbini, Autista Social, Caio Andaluz Advocacia, CGM Marcenaria, Fivex Solutions e Lins Payments. Na parte de automação, mantenho agentes internos da Lins Partners, importador de conversões offline do Google Ads, ferramentas de anúncios e experimentos de dados e trading. O código desses trabalhos fica privado.
 
 ## Código aberto
 
