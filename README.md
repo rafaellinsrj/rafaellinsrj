@@ -38,7 +38,14 @@ A maior parte do código fica em repositório privado. Aqui está o mapa do que 
 - **Certame**: plataforma de campanhas com premiação, controles de origem e permissão, KYC e operação de bastidores. Python, PostgreSQL, Redis, Docker e TypeScript.
 - **ZapPop**: atendimento pelo WhatsApp em modelo white-label, com múltiplas instâncias, automações, IA e pagamentos. Node.js, TypeScript, React, PostgreSQL, Redis, nginx e PM2.
 - **LinsOS**: plataforma SaaS multi-tenant para agentes e automações. Next.js, FastAPI, PostgreSQL, Redis e Celery.
-- **Sitefacil**: criação e publicação de sites para pequenos negócios, com landing pages e automação comercial. TypeScript e Next.js.
+
+### Trajetória e sistemas anteriores
+
+- **Swiss Private**: direção de tecnologia em operação financeira, com arquitetura, APIs, dados, segurança, auditoria e produção.
+- **Escritório de advocacia M.A.**: liderança técnica com equipe de desenvolvedores, automação dos fluxos comercial, contratos, financeiro, cobrança, pós-venda, protocolo e agendamento, integração com tribunais e IA com revisão humana. A base saiu de cerca de 400 para 15 mil clientes.
+- **Agioon**: direção executiva de operação de tecnologia e intermediação de negócios, com blockchain, redes EVM, ERC-20, Web3.js, Ethers.js, Node.js, TypeScript, PostgreSQL e Redis.
+- **Eleva Educação (Pensi)**: processos internos, treinamentos e melhoria de rotinas operacionais em rede de ensino.
+- **Rio Tech**: direção técnica de plataforma de segurança pública com GPS, Google Maps API, geofencing, WebSocket, PostgreSQL com PostGIS, Redis, OpenCV, Node.js, Linux e nginx.
 
 ### Ferramentas web
 
