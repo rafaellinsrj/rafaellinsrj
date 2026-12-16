@@ -32,24 +32,24 @@ A maior parte do código fica em repositório privado. Aqui está o mapa do que 
 
 - **[Lins Partners](https://linspartners.com)**: empresa que gerencia meus produtos e projetos de clientes. Site, painel administrativo, agentes de IA, MCPs e automações internas. Next.js, React, TypeScript, Node.js, PostgreSQL, Cloudflare e Docker.
 - **[Hyre](https://hyre.global)**: página na bio, respostas automáticas no direct e planejador de conteúdo para pequenas empresas. Nasceu como Bioo e depois virou Hyre. Next.js 16, React 19, Node.js 24 e PostgreSQL 18.
-- **Escolhi Brasil**: plataforma de conteúdo e serviços por cidade, com área administrativa, pagamentos, mapas e controle de acesso por cidade e função. PHP 8.3, PostgreSQL 17 com RLS, API REST, PWA, nginx, Cloudflare e Docker.
-- **The Moneta Post**: portal de notícias financeiras em três idiomas, com coleta, tradução, revisão e publicação assistidas por IA. Python, FastAPI, Celery, PostgreSQL com pgvector, Redis, Docker e Next.js.
-- **Vero Markets**: plataforma de mercados de previsão com livro de ofertas, Pix, USDC, KYC e motor de matching. PHP, Laravel, React, TypeScript, MySQL, Redis, Go e Polygon.
-- **Certame**: plataforma de campanhas com premiação, controles de origem e permissão, KYC e operação de bastidores. Python, PostgreSQL, Redis, Docker e TypeScript.
-- **ZapPop**: atendimento pelo WhatsApp em modelo white-label, com múltiplas instâncias, automações, IA e pagamentos. Node.js, TypeScript, React, PostgreSQL, Redis, nginx e PM2.
-- **LinsOS**: plataforma SaaS multi-tenant para agentes e automações. Next.js, FastAPI, PostgreSQL, Redis e Celery.
+- [Escolhi Brasil](https://rafaellinsrj.github.io/projetos/escolhi-brasil/): plataforma de conteúdo e serviços por cidade, com área administrativa, pagamentos, mapas e controle de acesso por cidade e função. PHP 8.3, PostgreSQL 17 com RLS, API REST, PWA, nginx, Cloudflare e Docker.
+- [The Moneta Post](https://rafaellinsrj.github.io/projetos/moneta/): portal de notícias financeiras em três idiomas, com coleta, tradução, revisão e publicação assistidas por IA. Python, FastAPI, Celery, PostgreSQL com pgvector, Redis, Docker e Next.js.
+- [Vero Markets](https://rafaellinsrj.github.io/projetos/vero-markets/): plataforma de mercados de previsão com livro de ofertas, Pix, USDC, KYC e motor de matching. PHP, Laravel, React, TypeScript, MySQL, Redis, Go e Polygon.
+- [Certame](https://rafaellinsrj.github.io/projetos/certame/): plataforma de campanhas com premiação, controles de origem e permissão, KYC e operação de bastidores. Python, PostgreSQL, Redis, Docker e TypeScript.
+- [ZapPop](https://rafaellinsrj.github.io/projetos/): atendimento pelo WhatsApp em modelo white-label, com múltiplas instâncias, automações, IA e pagamentos. Node.js, TypeScript, React, PostgreSQL, Redis, nginx e PM2.
+- [LinsOS](https://rafaellinsrj.github.io/projetos/): plataforma SaaS multi-tenant para agentes e automações. Next.js, FastAPI, PostgreSQL, Redis e Celery.
 
 ### Trajetória e sistemas anteriores
 
-- **Swiss Private**: direção de tecnologia em operação financeira, com arquitetura, APIs, dados, segurança, auditoria e produção.
-- **Escritório de advocacia M.A.**: liderança técnica com equipe de desenvolvedores, automação dos fluxos comercial, contratos, financeiro, cobrança, pós-venda, protocolo e agendamento, integração com tribunais e IA com revisão humana. A base saiu de cerca de 400 para 15 mil clientes.
-- **Agioon**: direção executiva de operação de tecnologia e intermediação de negócios, com blockchain, redes EVM, ERC-20, Web3.js, Ethers.js, Node.js, TypeScript, PostgreSQL e Redis.
-- **Eleva Educação (Pensi)**: processos internos, treinamentos e melhoria de rotinas operacionais em rede de ensino.
-- **Rio Tech**: direção técnica de plataforma de segurança pública com GPS, Google Maps API, geofencing, WebSocket, PostgreSQL com PostGIS, Redis, OpenCV, Node.js, Linux e nginx.
+- [Swiss Private](https://rafaellinsrj.github.io/experiencia/): direção de tecnologia em operação financeira, com arquitetura, APIs, dados, segurança, auditoria e produção.
+- [Escritório de advocacia M.A.](https://rafaellinsrj.github.io/experiencia/): liderança técnica com equipe de desenvolvedores, automação dos fluxos comercial, contratos, financeiro, cobrança, pós-venda, protocolo e agendamento, integração com tribunais e IA com revisão humana. A base saiu de cerca de 400 para 15 mil clientes.
+- [Agioon](https://rafaellinsrj.github.io/experiencia/): direção executiva de operação de tecnologia e intermediação de negócios, com blockchain, redes EVM, ERC-20, Web3.js, Ethers.js, Node.js, TypeScript, PostgreSQL e Redis.
+- [Eleva Educação (Pensi)](https://rafaellinsrj.github.io/experiencia/): processos internos, treinamentos e melhoria de rotinas operacionais em rede de ensino.
+- [Rio Tech](https://rafaellinsrj.github.io/experiencia/): direção técnica de plataforma de segurança pública com GPS, Google Maps API, geofencing, WebSocket, PostgreSQL com PostGIS, Redis, OpenCV, Node.js, Linux e nginx.
 
 ### Ferramentas web
 
-Projetos menores, feitos para resolver uma tarefa sem cadastro e sem enrolação: **Datera** para datas e contagem de dias, **TikTak** para relógios e fusos, **Qriar** para QR codes e links, **Sortea** para sorteios, **Somma** para calculadoras, **Currículo** para montar e exportar currículo, **Vrum** para consultas de veículos, **Plink** para moedas e criptoativos, **Lotta** para loterias, **Converto** para conversão de unidades, **My Download** para baixar vídeos públicos, **Feria** para feriados, **Zodia** para mapa astral, teste de **velocidade da internet** e **Dicionário dos sonhos**. As telas estão no [portfólio](https://rafaellinsrj.github.io/projetos/).
+Projetos menores, feitos para resolver uma tarefa sem cadastro e sem enrolação: [Datera](https://rafaellinsrj.github.io/projetos/) para datas e contagem de dias, [TikTak](https://rafaellinsrj.github.io/projetos/) para relógios e fusos, [Qriar](https://rafaellinsrj.github.io/projetos/) para QR codes e links, [Sortea](https://rafaellinsrj.github.io/projetos/) para sorteios, [Somma](https://rafaellinsrj.github.io/projetos/) para calculadoras, [Currículo](https://rafaellinsrj.github.io/projetos/) para montar e exportar currículo, [Vrum](https://rafaellinsrj.github.io/projetos/) para consultas de veículos, [Plink](https://rafaellinsrj.github.io/projetos/) para moedas e criptoativos, [Lotta](https://rafaellinsrj.github.io/projetos/) para loterias, [Converto](https://rafaellinsrj.github.io/projetos/) para conversão de unidades, [My Download](https://rafaellinsrj.github.io/projetos/) para baixar vídeos públicos, [Feria](https://rafaellinsrj.github.io/projetos/) para feriados, [Zodia](https://rafaellinsrj.github.io/projetos/) para mapa astral, teste de [velocidade da internet](https://rafaellinsrj.github.io/projetos/) e [Dicionário dos sonhos](https://rafaellinsrj.github.io/projetos/). As telas estão no [portfólio](https://rafaellinsrj.github.io/projetos/).
 
 ### Sites, automações e experimentos
 
